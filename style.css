@@ -1,0 +1,25 @@
+body{
+  margin:0;
+  padding:0;
+}
+
+nav{
+  background-color:#ff99b9;
+  height:50px;
+  display:flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color:#ffd6e4;
+  text-decoration:none;
+  margin:auto;
+}
+
+nav a:hover {
+  color:#f53d7c;
+}
+
+.galeria{
+  width:200px;
+}
